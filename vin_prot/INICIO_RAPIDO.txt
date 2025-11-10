@@ -1,0 +1,125 @@
+================================================================================
+  SISTEMA DE VINCULACIÓN CBTIS 258 - CONCURSO DE PROTOTIPOS
+  GUÍA DE INICIO RÁPIDO
+================================================================================
+
+📋 INSTALACIÓN EN 3 PASOS:
+
+1. INICIAR XAMPP
+   ✓ Abrir XAMPP Control Panel
+   ✓ Iniciar Apache
+   ✓ Iniciar MySQL
+
+2. CREAR BASE DE DATOS
+   ✓ Ir a: http://localhost/phpmyadmin
+   ✓ Importar: database/schema.sql (crea BD "vin_prot" automáticamente)
+   ✓ OPCIONAL: Importar database/datos_ejemplo.sql (para pruebas)
+
+3. ACCEDER AL SISTEMA
+   ✓ Abrir: http://localhost/vin_prot
+   ✓ Listo para usar!
+
+================================================================================
+
+🔑 CREDENCIALES DE ACCESO:
+
+ADMINISTRADOR:
+  Email: admin@cbtis258.edu.mx
+  Contraseña: admin123
+
+JUECES DE PRUEBA (si importó datos_ejemplo.sql):
+  Email: juan.perez@cbtis258.edu.mx
+  Email: maria.lopez@cbtis258.edu.mx
+  Email: carlos.ramirez@cbtis258.edu.mx
+  Email: ana.martinez@cbtis258.edu.mx
+  Email: roberto.gonzalez@cbtis258.edu.mx
+  Email: laura.sanchez@cbtis258.edu.mx
+  
+  Contraseña para todos: admin123
+
+================================================================================
+
+📊 TIPOS DE PROTOTIPOS:
+
+1. ✨ Prototipo tecnológico
+2. 📚 Prototipo didáctico
+3. 💻 Prototipo desarrollo de software
+4. 🌱 Emprendedor verde
+5. 🤝 Emprendedor social
+6. 🚀 Emprendedor en tecnologías
+
+================================================================================
+
+🎯 FLUJO DE TRABAJO:
+
+ADMINISTRADOR:
+  1. Registrar prototipos (Pestaña: Prototipos)
+  2. Registrar jueces (Pestaña: Jueces)
+  3. Asignar 3 jueces a cada prototipo
+  4. Ver reportes (Pestaña: Reportes)
+
+JUEZ:
+  1. Iniciar sesión
+  2. Ir a pestaña "Evaluaciones"
+  3. Evaluar prototipos asignados (Puntaje 0-100)
+  4. Ver reportes
+
+================================================================================
+
+📈 REPORTES DISPONIBLES:
+
+1. Resultados Generales - Todos los prototipos con evaluaciones
+2. Top 5 por Tipo - Mejores de cada categoría
+3. Ganadores Generales - Top 5 del concurso
+4. Proyectos Evaluados - Con 3 evaluaciones completas
+5. Estadísticas - Resumen del sistema
+
+================================================================================
+
+⚠️ IMPORTANTE:
+
+✓ Cada prototipo DEBE tener exactamente 3 jueces
+✓ Puntaje válido: 0 a 100
+✓ El promedio se calcula automáticamente
+✓ Estado cambia a "Evaluado" con 3 evaluaciones completas
+
+================================================================================
+
+📚 DOCUMENTACIÓN COMPLETA:
+
+- README.md - Documentación técnica completa
+- INSTRUCCIONES.md - Guía detallada de usuario
+- database/schema.sql - Estructura de base de datos
+- database/datos_ejemplo.sql - Datos de prueba
+
+================================================================================
+
+🆘 PROBLEMAS COMUNES:
+
+❌ "Error de conexión a la base de datos"
+   → Verificar que MySQL esté iniciado en XAMPP
+   → Verificar que la base de datos esté creada
+
+❌ "No se muestran los prototipos"
+   → Verificar que se importó schema.sql
+   → Verificar que hay datos en la base de datos
+
+❌ "No puedo iniciar sesión"
+   → Verificar email y contraseña
+   → Usar credenciales por defecto: admin@cbtis258.edu.mx / admin123
+
+================================================================================
+
+📞 SOPORTE:
+
+Para ayuda adicional, consultar:
+- README.md (documentación técnica)
+- INSTRUCCIONES.md (guía de usuario)
+- Departamento de Vinculación CBTIS 258
+
+================================================================================
+
+Sistema desarrollado para CBTIS 258 - Departamento de Vinculación
+© 2025 - Todos los derechos reservados
+
+================================================================================

@@ -1,0 +1,55 @@
+================================================================================
+  CAMBIO DE NOMBRE DE BASE DE DATOS
+================================================================================
+
+✅ CAMBIO REALIZADO:
+
+Nombre anterior: cbtis258_vinculacion
+Nombre nuevo:    vin_prot
+
+================================================================================
+
+📝 ARCHIVOS ACTUALIZADOS:
+
+1. config/database.php
+   - Cambiado: $db_name = "vin_prot"
+
+2. database/schema.sql
+   - Cambiado: CREATE DATABASE IF NOT EXISTS vin_prot
+   - Cambiado: USE vin_prot
+
+3. database/datos_ejemplo.sql
+   - Cambiado: USE vin_prot
+
+4. README.md
+   - Actualizada documentación con nuevo nombre de BD
+
+5. INSTRUCCIONES.md
+   - Actualizada guía de instalación
+
+6. INICIO_RAPIDO.txt
+   - Actualizada guía rápida
+
+================================================================================
+
+🚀 INSTALACIÓN ACTUALIZADA:
+
+1. Iniciar XAMPP (Apache + MySQL)
+
+2. Ir a: http://localhost/phpmyadmin
+
+3. Importar: database/schema.sql
+   → Esto creará automáticamente la base de datos "vin_prot"
+
+4. OPCIONAL: Importar database/datos_ejemplo.sql
+   → Agrega datos de prueba (12 prototipos, 6 jueces, evaluaciones)
+
+5. Acceder a: http://localhost/vin_prot
+
+================================================================================
+
+✅ TODO LISTO PARA USAR
+
+El sistema ahora está configurado para usar la base de datos "vin_prot"
+
+================================================================================
